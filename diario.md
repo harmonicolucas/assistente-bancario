@@ -3,3 +3,4 @@
 - 2025-06-14: Explicar o que fazer com um cartao perdido.
 - 2025-06-17: Indicar o horario do balcao de exemplo.
 - 2025-06-19: Deixar claro que o credito nao e aprovado aqui.
+- 2025-06-21: Pedir o valor quando ele falta.
