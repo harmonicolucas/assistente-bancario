@@ -5,3 +5,4 @@
 - 2025-06-19: Deixar claro que o credito nao e aprovado aqui.
 - 2025-06-21: Pedir o valor quando ele falta.
 - 2025-06-25: Manter a conta de exemplo intacta.
+- 2025-06-25: Revisao do mesmo dia.
