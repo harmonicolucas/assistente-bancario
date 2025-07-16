@@ -10,3 +10,4 @@
 - 2025-07-03: Simular uma transferencia dentro do saldo (03/07/2025).
 - 2025-07-07: Recusar a transferencia sem saldo (07/07/2025).
 - 2025-07-14: Explicar o que fazer com um cartao perdido (14/07/2025).
+- 2025-07-16: Indicar o horario do balcao de exemplo (16/07/2025).
