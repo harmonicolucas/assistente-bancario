@@ -12,3 +12,4 @@
 - 2025-07-14: Explicar o que fazer com um cartao perdido (14/07/2025).
 - 2025-07-16: Indicar o horario do balcao de exemplo (16/07/2025).
 - 2025-07-18: Deixar claro que o credito nao e aprovado aqui (18/07/2025).
+- 2025-07-21: Pedir o valor quando ele falta (21/07/2025).
