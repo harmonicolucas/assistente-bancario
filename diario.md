@@ -15,3 +15,4 @@
 - 2025-07-21: Pedir o valor quando ele falta (21/07/2025).
 - 2025-07-24: Manter a conta de exemplo intacta (24/07/2025).
 - 2025-07-24: Revisao do mesmo dia.
+- 2025-07-26: Responder ao pedido de saldo (26/07/2025).
