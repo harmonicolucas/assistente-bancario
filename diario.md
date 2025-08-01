@@ -18,3 +18,4 @@
 - 2025-07-26: Responder ao pedido de saldo (26/07/2025).
 - 2025-07-28: Simular uma transferencia dentro do saldo (28/07/2025).
 - 2025-07-31: Recusar a transferencia sem saldo (31/07/2025).
+- 2025-08-01: Explicar o que fazer com um cartao perdido (01/08/2025).
