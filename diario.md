@@ -20,3 +20,4 @@
 - 2025-07-31: Recusar a transferencia sem saldo (31/07/2025).
 - 2025-08-01: Explicar o que fazer com um cartao perdido (01/08/2025).
 - 2025-08-02: Indicar o horario do balcao de exemplo (02/08/2025).
+- 2025-08-06: Deixar claro que o credito nao e aprovado aqui (06/08/2025).
