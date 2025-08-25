@@ -26,3 +26,4 @@
 - 2025-08-15: Revisao do mesmo dia.
 - 2025-08-18: Responder ao pedido de saldo (18/08/2025).
 - 2025-08-22: Simular uma transferencia dentro do saldo (22/08/2025).
+- 2025-08-25: Recusar a transferencia sem saldo (25/08/2025).
