@@ -34,3 +34,4 @@
 - 2025-09-12: Manter a conta de exemplo intacta (12/09/2025).
 - 2025-09-12: Revisao do mesmo dia.
 - 2025-09-18: Responder ao pedido de saldo (18/09/2025).
+- 2025-09-19: Simular uma transferencia dentro do saldo (19/09/2025).
