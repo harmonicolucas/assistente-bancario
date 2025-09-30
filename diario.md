@@ -38,3 +38,4 @@
 - 2025-09-22: Recusar a transferencia sem saldo (22/09/2025).
 - 2025-09-24: Explicar o que fazer com um cartao perdido (24/09/2025).
 - 2025-09-27: Indicar o horario do balcao de exemplo (27/09/2025).
+- 2025-09-30: Deixar claro que o credito nao e aprovado aqui (30/09/2025).
