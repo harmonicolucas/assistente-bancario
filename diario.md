@@ -40,3 +40,4 @@
 - 2025-09-27: Indicar o horario do balcao de exemplo (27/09/2025).
 - 2025-09-30: Deixar claro que o credito nao e aprovado aqui (30/09/2025).
 - 2025-10-01: Pedir o valor quando ele falta (01/10/2025).
+- 2025-10-06: Manter a conta de exemplo intacta (06/10/2025).
