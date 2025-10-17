@@ -43,3 +43,4 @@
 - 2025-10-06: Manter a conta de exemplo intacta (06/10/2025).
 - 2025-10-06: Revisao do mesmo dia.
 - 2025-10-10: Responder ao pedido de saldo (10/10/2025).
+- 2025-10-17: Simular uma transferencia dentro do saldo (17/10/2025).
