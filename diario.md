@@ -51,3 +51,4 @@
 - 2025-11-05: Pedir o valor quando ele falta (05/11/2025).
 - 2025-11-10: Manter a conta de exemplo intacta (10/11/2025).
 - 2025-11-10: Revisao do mesmo dia.
+- 2025-11-15: Responder ao pedido de saldo (15/11/2025).
