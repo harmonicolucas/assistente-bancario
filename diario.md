@@ -54,3 +54,4 @@
 - 2025-11-15: Responder ao pedido de saldo (15/11/2025).
 - 2025-11-19: Simular uma transferencia dentro do saldo (19/11/2025).
 - 2025-11-23: Recusar a transferencia sem saldo (23/11/2025).
+- 2025-11-28: Explicar o que fazer com um cartao perdido (28/11/2025).
