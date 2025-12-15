@@ -59,3 +59,4 @@
 - 2025-12-04: Deixar claro que o credito nao e aprovado aqui (04/12/2025).
 - 2025-12-09: Pedir o valor quando ele falta (09/12/2025).
 - 2025-12-15: Manter a conta de exemplo intacta (15/12/2025).
+- 2025-12-15: Revisao do mesmo dia.
