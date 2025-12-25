@@ -62,3 +62,4 @@
 - 2025-12-15: Revisao do mesmo dia.
 - 2025-12-20: Responder ao pedido de saldo (20/12/2025).
 - 2025-12-23: Simular uma transferencia dentro do saldo (23/12/2025).
+- 2025-12-25: Recusar a transferencia sem saldo (25/12/2025).
