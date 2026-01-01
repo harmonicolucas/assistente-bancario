@@ -64,3 +64,4 @@
 - 2025-12-23: Simular uma transferencia dentro do saldo (23/12/2025).
 - 2025-12-25: Recusar a transferencia sem saldo (25/12/2025).
 - 2025-12-30: Explicar o que fazer com um cartao perdido (30/12/2025).
+- 2026-01-01: Indicar o horario do balcao de exemplo (01/01/2026).
