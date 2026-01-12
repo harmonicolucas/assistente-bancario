@@ -66,3 +66,4 @@
 - 2025-12-30: Explicar o que fazer com um cartao perdido (30/12/2025).
 - 2026-01-01: Indicar o horario do balcao de exemplo (01/01/2026).
 - 2026-01-08: Deixar claro que o credito nao e aprovado aqui (08/01/2026).
+- 2026-01-12: Pedir o valor quando ele falta (12/01/2026).
