@@ -68,3 +68,4 @@
 - 2026-01-08: Deixar claro que o credito nao e aprovado aqui (08/01/2026).
 - 2026-01-12: Pedir o valor quando ele falta (12/01/2026).
 - 2026-01-14: Manter a conta de exemplo intacta (14/01/2026).
+- 2026-01-14: Revisao do mesmo dia.
