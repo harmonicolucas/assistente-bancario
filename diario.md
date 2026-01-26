@@ -72,3 +72,4 @@
 - 2026-01-15: Responder ao pedido de saldo (15/01/2026).
 - 2026-01-19: Simular uma transferencia dentro do saldo (19/01/2026).
 - 2026-01-21: Recusar a transferencia sem saldo (21/01/2026).
+- 2026-01-26: Explicar o que fazer com um cartao perdido (26/01/2026).
