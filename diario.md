@@ -76,3 +76,4 @@
 - 2026-01-27: Indicar o horario do balcao de exemplo (27/01/2026).
 - 2026-01-30: Deixar claro que o credito nao e aprovado aqui (30/01/2026).
 - 2026-02-03: Pedir o valor quando ele falta (03/02/2026).
+- 2026-02-06: Manter a conta de exemplo intacta (06/02/2026).
