@@ -79,3 +79,4 @@
 - 2026-02-06: Manter a conta de exemplo intacta (06/02/2026).
 - 2026-02-06: Revisao do mesmo dia.
 - 2026-02-09: Responder ao pedido de saldo (09/02/2026).
+- 2026-02-12: Simular uma transferencia dentro do saldo (12/02/2026).
