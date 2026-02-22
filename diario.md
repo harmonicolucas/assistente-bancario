@@ -82,3 +82,4 @@
 - 2026-02-12: Simular uma transferencia dentro do saldo (12/02/2026).
 - 2026-02-16: Recusar a transferencia sem saldo (16/02/2026).
 - 2026-02-19: Explicar o que fazer com um cartao perdido (19/02/2026).
+- 2026-02-22: Indicar o horario do balcao de exemplo (22/02/2026).
