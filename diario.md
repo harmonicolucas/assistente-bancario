@@ -88,3 +88,4 @@
 - 2026-03-05: Manter a conta de exemplo intacta (05/03/2026).
 - 2026-03-05: Revisao do mesmo dia.
 - 2026-03-08: Responder ao pedido de saldo (08/03/2026).
+- 2026-03-11: Simular uma transferencia dentro do saldo (11/03/2026).
