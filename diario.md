@@ -95,3 +95,4 @@
 - 2026-03-27: Deixar claro que o credito nao e aprovado aqui (27/03/2026).
 - 2026-03-30: Pedir o valor quando ele falta (30/03/2026).
 - 2026-04-01: Manter a conta de exemplo intacta (01/04/2026).
+- 2026-04-01: Revisao do mesmo dia.
