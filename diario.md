@@ -100,3 +100,4 @@
 - 2026-04-08: Simular uma transferencia dentro do saldo (08/04/2026).
 - 2026-04-10: Recusar a transferencia sem saldo (10/04/2026).
 - 2026-04-11: Explicar o que fazer com um cartao perdido (11/04/2026).
+- 2026-04-15: Indicar o horario do balcao de exemplo (15/04/2026).
