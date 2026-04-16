@@ -101,3 +101,4 @@
 - 2026-04-10: Recusar a transferencia sem saldo (10/04/2026).
 - 2026-04-11: Explicar o que fazer com um cartao perdido (11/04/2026).
 - 2026-04-15: Indicar o horario do balcao de exemplo (15/04/2026).
+- 2026-04-16: Deixar claro que o credito nao e aprovado aqui (16/04/2026).
