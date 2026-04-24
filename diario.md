@@ -105,3 +105,4 @@
 - 2026-04-21: Pedir o valor quando ele falta (21/04/2026).
 - 2026-04-22: Manter a conta de exemplo intacta (22/04/2026).
 - 2026-04-22: Revisao do mesmo dia.
+- 2026-04-24: Responder ao pedido de saldo (24/04/2026).
