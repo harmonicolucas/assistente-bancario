@@ -107,3 +107,4 @@
 - 2026-04-22: Revisao do mesmo dia.
 - 2026-04-24: Responder ao pedido de saldo (24/04/2026).
 - 2026-04-28: Simular uma transferencia dentro do saldo (28/04/2026).
+- 2026-05-01: Recusar a transferencia sem saldo (01/05/2026).
