@@ -110,3 +110,4 @@
 - 2026-05-01: Recusar a transferencia sem saldo (01/05/2026).
 - 2026-05-03: Explicar o que fazer com um cartao perdido (03/05/2026).
 - 2026-05-05: Indicar o horario do balcao de exemplo (05/05/2026).
+- 2026-05-07: Deixar claro que o credito nao e aprovado aqui (07/05/2026).
