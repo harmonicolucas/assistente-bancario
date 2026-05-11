@@ -112,3 +112,4 @@
 - 2026-05-05: Indicar o horario do balcao de exemplo (05/05/2026).
 - 2026-05-07: Deixar claro que o credito nao e aprovado aqui (07/05/2026).
 - 2026-05-10: Pedir o valor quando ele falta (10/05/2026).
+- 2026-05-11: Manter a conta de exemplo intacta (11/05/2026).
