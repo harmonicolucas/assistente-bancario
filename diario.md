@@ -115,3 +115,4 @@
 - 2026-05-11: Manter a conta de exemplo intacta (11/05/2026).
 - 2026-05-11: Revisao do mesmo dia.
 - 2026-05-13: Responder ao pedido de saldo (13/05/2026).
+- 2026-05-14: Simular uma transferencia dentro do saldo (14/05/2026).
