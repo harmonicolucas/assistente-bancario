@@ -117,3 +117,4 @@
 - 2026-05-13: Responder ao pedido de saldo (13/05/2026).
 - 2026-05-14: Simular uma transferencia dentro do saldo (14/05/2026).
 - 2026-05-17: Recusar a transferencia sem saldo (17/05/2026).
+- 2026-05-20: Explicar o que fazer com um cartao perdido (20/05/2026).
