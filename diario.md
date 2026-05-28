@@ -120,3 +120,4 @@
 - 2026-05-20: Explicar o que fazer com um cartao perdido (20/05/2026).
 - 2026-05-25: Indicar o horario do balcao de exemplo (25/05/2026).
 - 2026-05-27: Deixar claro que o credito nao e aprovado aqui (27/05/2026).
+- 2026-05-28: Pedir o valor quando ele falta (28/05/2026).
