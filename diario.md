@@ -132,3 +132,4 @@
 - 2026-06-12: Pedir o valor quando ele falta (12/06/2026).
 - 2026-06-15: Manter a conta de exemplo intacta (15/06/2026).
 - 2026-06-15: Revisao do mesmo dia.
+- 2026-06-16: Responder ao pedido de saldo (16/06/2026).
