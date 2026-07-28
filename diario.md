@@ -154,3 +154,4 @@
 - 2026-07-23: Simular uma transferencia dentro do saldo (23/07/2026).
 - 2026-07-24: Recusar a transferencia sem saldo (24/07/2026).
 - 2026-07-27: Explicar o que fazer com um cartao perdido (27/07/2026).
+- 2026-07-28: Indicar o horario do balcao de exemplo (28/07/2026).
