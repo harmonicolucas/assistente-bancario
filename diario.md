@@ -160,3 +160,4 @@
 - 2026-08-01: Manter a conta de exemplo intacta (01/08/2026).
 - 2026-08-01: Revisao do mesmo dia.
 - 2026-08-03: Responder ao pedido de saldo (03/08/2026).
+- 2026-08-04: Simular uma transferencia dentro do saldo (04/08/2026).
