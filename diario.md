@@ -165,3 +165,4 @@
 - 2026-08-12: Explicar o que fazer com um cartao perdido (12/08/2026).
 - 2026-08-13: Indicar o horario do balcao de exemplo (13/08/2026).
 - 2026-08-14: Deixar claro que o credito nao e aprovado aqui (14/08/2026).
+- 2026-08-17: Pedir o valor quando ele falta (17/08/2026).
