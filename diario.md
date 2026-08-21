@@ -168,3 +168,4 @@
 - 2026-08-17: Pedir o valor quando ele falta (17/08/2026).
 - 2026-08-18: Manter a conta de exemplo intacta (18/08/2026).
 - 2026-08-18: Revisao do mesmo dia.
+- 2026-08-21: Responder ao pedido de saldo (21/08/2026).
