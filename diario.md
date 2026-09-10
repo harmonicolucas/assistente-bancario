@@ -177,3 +177,4 @@
 - 2026-09-03: Pedir o valor quando ele falta (03/09/2026).
 - 2026-09-09: Manter a conta de exemplo intacta (09/09/2026).
 - 2026-09-09: Revisao do mesmo dia.
+- 2026-09-10: Responder ao pedido de saldo (10/09/2026).
