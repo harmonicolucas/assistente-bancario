@@ -182,3 +182,4 @@
 - 2026-09-15: Recusar a transferencia sem saldo (15/09/2026).
 - 2026-09-16: Explicar o que fazer com um cartao perdido (16/09/2026).
 - 2026-09-17: Indicar o horario do balcao de exemplo (17/09/2026).
+- 2026-09-21: Deixar claro que o credito nao e aprovado aqui (21/09/2026).
