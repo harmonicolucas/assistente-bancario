@@ -185,3 +185,4 @@
 - 2026-09-21: Deixar claro que o credito nao e aprovado aqui (21/09/2026).
 - 2026-09-22: Pedir o valor quando ele falta (22/09/2026).
 - 2026-09-23: Manter a conta de exemplo intacta (23/09/2026).
+- 2026-09-23: Revisao do mesmo dia.
