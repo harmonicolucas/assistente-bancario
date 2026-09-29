@@ -189,3 +189,4 @@
 - 2026-09-25: Responder ao pedido de saldo (25/09/2026).
 - 2026-09-27: Simular uma transferencia dentro do saldo (27/09/2026).
 - 2026-09-28: Recusar a transferencia sem saldo (28/09/2026).
+- 2026-09-29: Explicar o que fazer com um cartao perdido (29/09/2026).
