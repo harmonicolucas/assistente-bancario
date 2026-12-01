@@ -1,10 +1,11 @@
 import unittest
 
-from assistente import CONTA, responder
+from assistente import CONTA, classificar, responder
 
 
 class AssistenteTeste(unittest.TestCase):
     def test_saldo(self):
+        self.assertEqual(classificar("qual e o saldo"), "saldo")
         self.assertIn("2500.00 MT", responder(CONTA, "qual e o saldo"))
 
     def test_transferencia_ok(self):
@@ -23,6 +24,7 @@ class AssistenteTeste(unittest.TestCase):
         self.assertIn("nao liga a um banco", responder(CONTA, "perdi o cartao"))
 
     def test_desconhecido(self):
+        self.assertEqual(classificar("bom dia"), "desconhecida")
         self.assertIn("Posso ajudar", responder(CONTA, "bom dia"))
 
 

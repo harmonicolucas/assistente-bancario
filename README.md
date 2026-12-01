@@ -1,12 +1,17 @@
 # Assistente Bancario Inteligente
 
-Responde, por regras, a perguntas de saldo, transferencia, cartao, horario e emprestimo.
+Intencao, leitura do valor e resposta estao em modulos separados dentro de `src/assistente`.
 
-Usa uma conta de exemplo com 2500,00 MT. Nao se liga a um banco e nao move dinheiro a serio.
+Responde, por regras, a saldo, transferencia, cartao, horario e emprestimo. A conta de exemplo tem 2500,00 MT. Nada disto liga a um banco.
 
 ```
-python3 assistente.py
-python3 test_assistente.py
+PYTHONPATH=src python3 -m assistente
+PYTHONPATH=src python3 tests/test_assistente.py
 ```
+
+## Documentacao
+
+- [Arquitectura](docs/arquitectura.md)
+- [Intencoes](docs/intencoes.md)
 
 Junho de 2025 a setembro de 2026.
